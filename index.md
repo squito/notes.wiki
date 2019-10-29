@@ -1,10 +1,8 @@
 My personal wiki
 
-* [Vim Cheatsheet](Vim Cheatsheet)
-* [Vimwiki setup](Vimwiki setup)
+* [Vim Cheatsheet](Vim_Cheatsheet)
+* [Vimwiki setup](Vimwiki_setup)
 
 
-* [Memory Notes](Memory Notes)
-* [Netty Notes](Netty Notes)
-
-[[Vim Cheatsheet]]
+* [Memory Notes](Memory_Notes)
+* [Netty Notes](Netty_Notes)
