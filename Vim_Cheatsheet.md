@@ -2,6 +2,44 @@ Running list of the new things I'm learning in vim, so I've got a handy referenc
 
 # New Tricks
 
+* tab basics
+
+`gt` or `gT` for next or previous.  `:tabs` to list tabs
+
+* with taboo plugin, use `:TabooRename [name]` to rename current tab BUT doesn't work in terminal mode
+
+* sessions
+
+save tabs etc. in a session.  `:mksession <file-name>`.  I've already setup `svim` alias for `nvim -S ~/basic-tab-session.vim`
+`:mks! ~/basic-tab-session.vim` to update saved session.
+
+* search for word under cursor with `<leader>*`
+ 
+* rebuild ctags with `ectags -R -f ./.git/tags .` (from root dir of project)
+* with custom mapping, rebuild with Ctrl-F12 
+* search ctags w/ `Ctrl-[` or `Ctrl-O` with CtrlP plugin (plus custom remapping)
+* more suggestions here https://andrew.stwrt.ca/posts/vim-ctags/ (I should try tagbar)
+
+* Read command into buffer
+
+
+```
+:read ![cmd]
+```
+
+useful in combo with `:new`, `:vnew`, or `:tabnew`.  Eg., show git some commit in a buffer:
+
+```
+:new
+:read !git show [sha]
+```
+
+(maybe this could be done better with fugitive plugin?)
+
+* Git blame w/ Fugitive plugin `:Gblame`
+
+(probably lots more I could do with this ...)
+
 * File Browsing
     * Ctrl-x Ctrl-f (in insert mode) to expand filename
     * gf (goto file), maybe with "new tab" first
@@ -75,6 +113,7 @@ TODO make a shortcut version of the above
 
 # To Learn
 
+* Sessions -- saving layouts & tabs
 * GV for browsing git history / msgs / diffs
 * ag (silver searcher) + some vim plugin
     *  Setup vim grep to use it, then output can be easily browsed
@@ -94,4 +133,10 @@ Stuff I've come across in random places, *might* be good tutorials to give me a 
 https://vim.fandom.com/wiki/Mapping_keys_in_Vim_-_Tutorial_(Part_1)
 
 
+
+Read this one, should be a good reference
+https://www.freecodecamp.org/news/learn-linux-vim-basic-features-19134461ab85/
+
+
+https://www.freecodecamp.org/news/a-guide-to-modern-web-development-with-neo-vim-333f7efbf8e2/
 
